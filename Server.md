@@ -1,13 +1,18 @@
 # server.js
 Server that connects to the CloudSQL database and runs various queries to interact with it.
 ## functions
-There are three functions in `server.js`
+There are five functions in `server.js`
+
+`sqlCommand` : generates SQL command to insert given data.
+
+`create_6dCode` : generates a code using uuidv4. The last 6 digits of generated code are returned.
 
 `downloadFile` : downloads a file from the GCP bucket into memory.
 
-`create_uuid` : generates a code using uuidv4. The last 6 digits of generated code are returned.
+`deleteFile` : deletes a file from the GCP bucket
 
-`sqlCommand` : generates SQL command to insert given data.
+`uploadFile` : uploads a file into the GCP bucket
+
 ## pages
 There are five pages in `server.js`
 
@@ -15,7 +20,7 @@ There are five pages in `server.js`
 
 `/update` : decrements the remaining number of downloads and deletes the proper rows in the database.
 
-`/delete` : displays the rows that need to be deleted
+`/deleteFile` : deletes a file from the GCP bucket
 
 `/uploadFile` : adds line into CloudSQL database from given array of data.
 
