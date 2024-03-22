@@ -17,10 +17,21 @@
 
 # Font/Symbols
 * Pulled from Google Fonts in `index.html`
-* Roboto Light
+* **FONT:** Roboto Light
+* **SYMBOLS:** close, check_box, check_box_outline_blank, visibility, visibility_off, copy, link
 
-# Containers
-* White background, box shadow, rounded corners
+# Noneditable Text Fields
+* White background, box shadow, and rounded corners **OR** transparent background
+* Black text
+* Emphasized text purple and bold
+<img src="https://github.com/karinachang/KITE/assets/80844614/0bc930f4-03a1-4e23-9aa6-95915e2e25aa" width="200"/>
+
+# Text Input Fields
+* Transparent background
+* Black border
+* Black text
+* Rounded corners
+<img src="https://github.com/karinachang/KITE/assets/80844614/71a9b714-2e68-4a86-a6af-802ee0530b58" width="250"/>
 
 # Buttons
 * Purple background
@@ -30,13 +41,6 @@
 * Box shadow
 * Rounded corners
 <img src="https://github.com/karinachang/KITE/assets/80844614/78f95464-fcfa-467c-b012-9795f7fec05a" width="100"/>
-
-# Text Input Field
-* Transparent background
-* Black border
-* Black text
-![image](https://github.com/karinachang/KITE/assets/80844614/71a9b714-2e68-4a86-a6af-802ee0530b58)
-
 
 # Background
 * SVG bubble images that rotate to create a fluid effect
