@@ -17,8 +17,8 @@
 
 # Font/Symbols
 * Pulled from Google Fonts in `index.html`
-* **FONT:** Roboto Light
-* **SYMBOLS:** close, check_box, check_box_outline_blank, visibility, visibility_off, copy, link
+* **Font:** Roboto Light
+* **Symbols:** close, check_box, check_box_outline_blank, visibility, visibility_off, copy, link
 
 # Noneditable Text Fields
 * White background, box shadow, and rounded corners **OR** transparent background
