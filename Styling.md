@@ -1,6 +1,3 @@
-
-![image](https://github.com/karinachang/KITE/assets/80844614/47e7539b-279a-4412-a9f0-ed1f73c9850c)
-
 # Logo
 <img src="https://github.com/karinachang/KITE/assets/80844614/4c7abef9-2b96-47bb-8e27-b3af5891e63d" width="100"/>
 <img src="https://github.com/karinachang/KITE/assets/80844614/96e27a66-6ec9-4a02-9fcb-458948c2d413" width="100"/>
@@ -45,6 +42,7 @@
 # Background
 * SVG bubble images that rotate to create a fluid effect
 * Code contained in `index.html` to apply the background to every page
+![image](https://github.com/karinachang/KITE/assets/80844614/47e7539b-279a-4412-a9f0-ed1f73c9850c)
 
 # CSS Files
 * Styling for each web page (JS file) is done in a CSS file of the same name
