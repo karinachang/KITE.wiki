@@ -1,4 +1,5 @@
-![image](https://github.com/karinachang/KITE/assets/80844614/7cd931b6-c563-49d1-ab19-ad45f2a4b8c8)
+
+![image](https://github.com/karinachang/KITE/assets/80844614/47e7539b-279a-4412-a9f0-ed1f73c9850c)
 
 # Logo
 <img src="https://github.com/karinachang/KITE/assets/80844614/4c7abef9-2b96-47bb-8e27-b3af5891e63d" width="100"/>
@@ -17,13 +18,25 @@
 # Font/Symbols
 * Pulled from Google Fonts in `index.html`
 * Roboto Light
-* Copy, Link
 
 # Containers
 * White background, box shadow, rounded corners
 
 # Buttons
-* Color fill, bold white text, black 2px border, box shadow, rounded corners
+* Purple background
+* Pink background on hover
+* White text
+* Black border
+* Box shadow
+* Rounded corners
+<img src="https://github.com/karinachang/KITE/assets/80844614/78f95464-fcfa-467c-b012-9795f7fec05a" width="100"/>
+
+# Text Input Field
+* Transparent background
+* Black border
+* Black text
+![image](https://github.com/karinachang/KITE/assets/80844614/71a9b714-2e68-4a86-a6af-802ee0530b58)
+
 
 # Background
 * SVG bubble images that rotate to create a fluid effect
