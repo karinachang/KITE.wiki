@@ -42,7 +42,7 @@
 # Background
 * SVG bubble images that rotate to create a fluid effect
 * Code contained in `index.html` to apply the background to every page
-![image](https://github.com/karinachang/KITE/assets/80844614/47e7539b-279a-4412-a9f0-ed1f73c9850c)
+<img src="https://github.com/karinachang/KITE/assets/80844614/47e7539b-279a-4412-a9f0-ed1f73c9850c" width="600"/>
 
 # CSS Files
 * Styling for each web page (JS file) is done in a CSS file of the same name
