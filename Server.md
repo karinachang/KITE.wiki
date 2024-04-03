@@ -30,4 +30,4 @@ There are five pages in `server.js`
 
 `/uploadFile` : adds line into CloudSQL database from given array of data.
 
-code page : uses a 6-digit code in the URL to query that line in the database.
+`/${hash}` : uses a 6-digit code in the URL to query that line in the database.
