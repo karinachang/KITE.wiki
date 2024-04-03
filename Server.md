@@ -1,5 +1,11 @@
 # server.js
-Server that connects to the CloudSQL database and runs various queries to interact with it.
+Server that connects to and interacts with KITE's CloudSQL database and storage bucket.
+
+## Connections
+To connect to the MySQL database, constants are created from user information stored in the server environment variables.
+
+To add and remove files from the storage bucket, a GCP service account is used.
+
 ## functions
 There are five functions in `server.js`
 
