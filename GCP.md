@@ -1,4 +1,6 @@
-Google Cloud Platform is used to host the database and backend. A user makes requests to a Cloud Functions backend through the web or mobile KITE applications. Cloud Functions then stores or retrieves data in the Cloud SQL database to serve the client.
+Google Cloud Platform is used to host the database and backend. KITE utilizes Cloud Run to host a docker container, a Cloud SQL database to store file information, and a storage bucket to store files.
+
+# Cloud Run
 
 # Bucket (File Storage)
 
@@ -33,4 +35,3 @@ Within the kitedb instance, there are five data bases. The databases `informatio
 
 The user database, `KITE`, has one table labeled `storage`. This table contains automatically hashed text, time of death, the number of current downloads, maximum downloads, an optional password, and a storage address stored as a string. 
 
-<img src="https://github.com/karinachang/KITE/assets/80844595/b4cbe972-7e5b-4c08-9aab-532275bc1762"/>
