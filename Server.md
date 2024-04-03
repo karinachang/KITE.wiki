@@ -18,7 +18,7 @@ There are five pages in `server.js`
 
 `/query` : returns all lines of data in CloudSQL database.
 
-`/update` : decrements the remaining number of downloads and deletes the proper rows in the database.
+`/updateFile` : decrements the remaining number of downloads and deletes the proper rows in the database.
 
 `/deleteFile` : deletes a file from the GCP bucket
 
