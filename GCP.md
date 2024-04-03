@@ -35,3 +35,6 @@ Within the kitedb instance, there are five data bases. The databases `informatio
 
 The user database, `KITE`, has one table labeled `storage`. This table contains a file's generated hash code, time of death, the number of remaining downloads, an optional password, and the name of the file as a string.
 
+![image](https://github.com/karinachang/KITE/assets/146487590/a2c582aa-cf47-46c9-96f4-8d82cb0cc10b)
+
+
