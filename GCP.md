@@ -25,7 +25,7 @@ The bucket is used as a storage location for files uploaded by clients.
 
 # Cloud SQL (Database)
 
-A MySQL instance hosted and managed entirely in GCP to store user-generated codes and their related files as well as any upload settings and specifications.
+A MySQL instance hosted and managed entirely in GCP to store user-unique codes, the location of their uploaded files in the storage bucket, and any upload settings and specifications related to their files.
 
 * Name: kitedb
 * Hosted on a VM (Compute Engine in GCP) with a single core processor, 3.75 GB RAM, and a 10GB SSD, non-scaling
@@ -41,8 +41,8 @@ Within the kitedb instance, there are five data bases. The databases `informatio
 
 <img src="https://github.com/karinachang/KITE/assets/80844595/c7d2c2f2-4710-45c8-b361-231280df0b1b" width="600"/>
 
-The user database, `KITE`, has one table labeled `storage`. This table contains a file's generated hash code, time of death, the number of remaining downloads, an optional password, and the name of the file as a string.
+The user database, `KITE`, has one table labeled `storage`. This table contains a file's generated hash code, time of death, the number of remaining downloads, an optional password, the name of the zip file as a string, the number of files in the zip file, and the total byte size of the zip file.
 
-![image](https://github.com/karinachang/KITE/assets/146487590/a2c582aa-cf47-46c9-96f4-8d82cb0cc10b)
+![image](https://github.com/karinachang/KITE/assets/146487590/a984353d-a869-46e3-9f2d-6accd0a60b11)
 
 
