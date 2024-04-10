@@ -1,6 +1,14 @@
-Google Cloud Platform is used to host the database and backend. KITE utilizes Cloud Run to host a docker container, a Cloud SQL database to store file information, and a storage bucket to store files.
+Google Cloud Platform is used to host the database and backend. KITE utilizes Compute Engine to host the backend on a VM, a Cloud SQL database to store file information, and a storage bucket to store files.
 
-# Cloud Run
+# Compute Engine
+* Name: backend
+* Zone: us-central1-a
+* Machine Type: e2-small
+* Boot Disk: Linux Debian 12
+* Storage: 10GB
+* External IP: 35.224.194.155
+
+Virtual Machine with Docker installed and a local repo of our GitHub in the home directory. `docker compose up` keeps the backend running on the VM, and the frontend communicates to it through the External IP address above. Our backend has JS code routing to our database and storage bucket.
 
 # Bucket (File Storage)
 
