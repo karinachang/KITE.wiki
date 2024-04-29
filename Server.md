@@ -22,7 +22,11 @@ There are five functions in `server.js`
 ## pages
 There are four pages in `server.js`
 
-`/query` : returns all lines of data in CloudSQL database.
+`/query` : receives a 6digit code from the frontend and returns the SQL query for that code.
+
+`/downloadFile` : 
+
+`/getTotalSize` : 
 
 `/updateFile` : decrements the number of remaining downloads of a given code and deletes the row in the database linked to that code if the remaining number of downloads is <1 or the time of death has passed.
 
