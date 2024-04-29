@@ -26,7 +26,7 @@ There are six pages in `server.js`
 
 `/downloadFile` : receives a 6-digit code from the front end and returns a link to the file associated with that code to be downloaded
 
-`/getTotalSize` : 
+`/getTotalSize` : receives 6-digit code from the front end and returns the total byte size of the file associated with it.
 
 `/updateFile` : decrements the number of remaining downloads of a given code and deletes the row in the database linked to that code if the remaining number of downloads is <1 or the time of death has passed.
 
