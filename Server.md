@@ -20,7 +20,7 @@ There are five functions in `server.js`
 `uploadFile` : uploads a given file into the GCP storage bucket
 
 ## pages
-There are four pages in `server.js`
+There are six pages in `server.js`
 
 `/query` : receives a 6-digit code from the frontend and returns the SQL query for that code.
 
