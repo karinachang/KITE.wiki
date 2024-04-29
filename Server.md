@@ -22,9 +22,9 @@ There are five functions in `server.js`
 ## pages
 There are four pages in `server.js`
 
-`/query` : receives a 6digit code from the frontend and returns the SQL query for that code.
+`/query` : receives a 6-digit code from the frontend and returns the SQL query for that code.
 
-`/downloadFile` : 
+`/downloadFile` : receives a 6-digit code from the front end and returns a link to the file associated with that code to be downloaded
 
 `/getTotalSize` : 
 
