@@ -46,45 +46,50 @@ Notes
 # Access.js
 Overview
 
-Access.js is a React component designed for the file download page on accesskite.com. This component allows users to select files from a list, see the total size of selected files, and initiate a download. It features a modal pop-up for confirming the download process.
+Access.js is a React component used for managing file downloads on accesskite.com. It enables users to authenticate, view file details, and initiate downloads. The component handles file selection, total size calculation, and download confirmation through a modal pop-up.
 States
 
-    files: An array of objects representing the files available for download. Each object contains file details like name, sizeInBytes, and checked status.
-    selectAll: A boolean state to manage the 'Select All' checkbox.
-    accessNumber: A state holding an access number, presumably used for file access validation or retrieval.
-    showDownloadModal: A boolean state to control the visibility of the download confirmation modal.
+    currentAccess: Stores information about the current file access session including file details and permissions.
+    hash: Retrieved from the URL parameters to identify specific file access sessions.
+
+Hooks
+
+    useParams: To extract hash parameter from the URL.
+    useNavigate: To handle redirections based on file existence and authentication status.
 
 Event Handlers
 
-    handleSelectAll: Toggles the checked status of all files in response to the 'Select All' checkbox.
-    handleDownloadClick: Initiates the download process. If at least one file is selected, it displays the modal; otherwise, it alerts the user to select a file.
-    handleCloseModal: Hides the download confirmation modal.
-    handleCheck: Toggles the checked status of an individual file and updates the selectAll state.
+    handleDownloadClick: Manages the file download process. It verifies if the file information is loaded and initiates a download if conditions are met.
 
 Utility Functions
 
-    calculateTotalSize: Calculates the total size of all selected files, converting bytes to a more readable format (KB, MB, GB).
+    calculateNumberFiles: Returns the number of files available in the current access session.
+    calculateTotalSize: Computes the total size of the files from the current access session, formatting the size into readable units like KB, MB, or GB.
 
-Modal Component
+Components
 
-    DownloadModal: A simple functional component that renders the download confirmation modal. It includes a message and a close button.
+    DownloadModal (implied but not shown in the provided code): This component would ideally manage the display of download confirmation, showing details and providing a user interaction point to proceed with or cancel the download.
 
 Rendering Logic
 
-    The component renders a list of files with checkboxes for selection.
-    It displays an input field for the access number and an 'Access File' button (functionality not specified in the provided code).
-    The total size of the selected files is displayed.
-    A 'Download' button is available. When clicked, it either shows a modal (if files are selected) or alerts the user to make a selection.
-    When visible, the modal overlays the screen, preventing interaction with other elements and blurring the background for focus. It contains a message about the download and a close button.
+    The main rendering block displays file access information including a unique access hash, the number of files, and their total size.
+    The download button triggers the download process.
+    Links for navigation to other parts of the site (Home and Upload) are also provided.
 
 Additional Notes
 
-*    The modal's implementation ensures that user interaction is focused on the download confirmation, enhancing usability.
-*    The CSS class blur-background applied to the .access-container div creates a blur effect on the rest of the page when the modal is active, focusing user attention on the modal.
-*    The functionality for actually downloading the files is not implemented in the provided code and should be added in accordance with the backend logic.
-*    The accessNumber state suggests functionality for accessing specific files, but this logic is not detailed in the provided code.
+    Error Handling: There are checks for file existence and password protection. Redirects or alerts are used to manage errors like incorrect passwords or non-existent files.
+    File Download Logic: Involves interacting with an API endpoint to fetch file URLs and using dynamic creation of anchor elements for downloading.
+    Password Protection: A prompt is used for entering a password if required, with session storage used to remember successful authentication.
 
-When the download button is clicked, a test file of size 0b will be downloaded to the local download and a dialog box to ensure a file was downloaded will appear. When clicking on the link `click here`, a different test file will be downloaded, and the page will be redirected to a file stored in the GCP bucket.
+Security Considerations
+
+    Ensure proper handling of user inputs to prevent security vulnerabilities such as XSS (Cross-Site Scripting).
+    Manage file downloads securely to prevent unauthorized access or leakage of sensitive information.
+
+Example Usage
+
+The Access.js component is designed to be used on a file download page where a user accesses specific files by entering a unique URL containing a hash. It's crucial that this component interacts securely with backend APIs to handle file data and authentication correctly.
 
 # Upload.js
 Overview
